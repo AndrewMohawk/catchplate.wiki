@@ -6,7 +6,7 @@
 
 ## Configure a client, not the console URL
 
-Open **Proxy setup → Connect a client** and select the client and permission. For a supplied example, use the complete private configuration and CA downloads; the file already contains the proxy endpoint and client login. **Proxy connection details and manual setup** contains those settings when configuring your own HTTP client. **Administrator settings** is a separate view for destination and OAuth application configuration; it is not part of running a client. The browser console at `https://catchplate.example.com/` and forward proxy at `https://catchplate-proxy.example.com/` are different services. Returning clients need a fresh handoff after the [rename](../catchplate-rename.md); do not rewrite an existing private configuration. Do not invent a port or use a private management address as the proxy.
+Open **Proxy setup → Connect a client** and select the client and permission. For a supplied example, use the complete private configuration and CA downloads; the file already contains the proxy endpoint and client login. **Proxy connection details and manual setup** contains those settings when configuring your own HTTP client. **Administrator settings** is a separate view for destination and OAuth application configuration; it is not part of running a client. The browser console at `https://catchplate.example.com/` and forward proxy at `https://catchplate-proxy.example.com/` are different services. Returning clients need a fresh handoff after the [rename](https://github.com/AndrewMohawk/catchplate/blob/main/docs/catchplate-rename.md); do not rewrite an existing private configuration. Do not invent a port or use a private management address as the proxy.
 
 Before a client and permission are selected, the page explains what is missing
 instead of showing an empty request template. **Add a permission for …** carries
@@ -29,7 +29,7 @@ The rename issued a new Catchplate CA. An old CA is not the same certificate
 under a new filename and will not validate this proxy's interception certificates.
 Replace old CA trust in each intended client with the verified new download;
 do not keep it as a fallback. Obtain a fresh private configuration and the
-[matching client release](../developer-quickstart.md#before-you-start) together.
+[matching client release](https://github.com/AndrewMohawk/catchplate/blob/main/docs/developer-quickstart.md#before-you-start) together.
 
 There are two TLS checks:
 

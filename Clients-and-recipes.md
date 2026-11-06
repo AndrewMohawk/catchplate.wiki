@@ -10,11 +10,11 @@ A **client** is your script, agent, CLI tool or CI job. It is not the provider a
 
 A GitHub App ID is **not** `CATCHPLATE_APP_ID`. The latter is the Catchplate client's UUID. A client can use a saved GitHub App connection without receiving its private key, JWT or installation token.
 
-**Already have access?** Start with the [handoff checklist](../developer-quickstart.md#before-you-start),
+**Already have access?** Start with the [handoff checklist](https://github.com/AndrewMohawk/catchplate/blob/main/docs/developer-quickstart.md#before-you-start),
 then choose a job below. You can skip **Set up one client** and environment-variable
 setup when using the complete private download. Use the client release matching
 your actual instance. The running Catchplate instance requires a fresh private
-configuration and its new CA after the [rename](../catchplate-rename.md);
+configuration and its new CA after the [rename](https://github.com/AndrewMohawk/catchplate/blob/main/docs/catchplate-rename.md);
 checking out new code does not update an old download or its trust settings.
 
 ## Choose the job before the library
@@ -43,11 +43,11 @@ your chosen path. They are alternatives, not a sequence to execute.
 | `x-username-*` | `node client.mjs --config /private/client.json` | `.venv/bin/python -I -B username.py --config /private/client.json` | `./x-username-example --config /private/client.json` |
 
 The `*` above means `node`, `python` or `go`; it is not a shell command. Build Go
-once using the [documented binary names](../developer-quickstart.md#1-prepare-one-example-once).
+once using the [documented binary names](https://github.com/AndrewMohawk/catchplate/blob/main/docs/developer-quickstart.md#1-prepare-one-example-once).
 Node dependencies and Python virtual environments are also reused. No per-run
 install, `go run`, Catchplate build or pilot is needed. The common-app HTTP/service
 and AI examples have separate environments and commands in their
-[README](../../examples/common-apps/README.md).
+[README](https://github.com/AndrewMohawk/catchplate/blob/main/examples/common-apps/README.md).
 
 ## Set up one client
 

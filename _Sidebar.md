@@ -1,6 +1,7 @@
 [Home](https://github.com/AndrewMohawk/catchplate/wiki/Home)
 
 - [Getting started](https://github.com/AndrewMohawk/catchplate/wiki/Getting-started)
+- [How Catchplate works](https://github.com/AndrewMohawk/catchplate/wiki/How-Catchplate-works)
 - [Credentials and providers](https://github.com/AndrewMohawk/catchplate/wiki/Credentials-and-providers)
 - [GitHub App setup](https://github.com/AndrewMohawk/catchplate/wiki/GitHub-App-setup)
 - [Google and X OAuth setup](https://github.com/AndrewMohawk/catchplate/wiki/OAuth-provider-setup)

@@ -5,7 +5,7 @@
 [Home](https://github.com/AndrewMohawk/catchplate/wiki/Home) · [Provider choices](https://github.com/AndrewMohawk/catchplate/wiki/Credentials-and-providers) · [Client recipes](https://github.com/AndrewMohawk/catchplate/wiki/Clients-and-recipes)
 
 **Already received a client JSON and CA?** Skip the administrator steps on this
-page and use the [developer quickstart](../developer-quickstart.md). You do not
+page and use the [developer quickstart](https://github.com/AndrewMohawk/catchplate/blob/main/docs/developer-quickstart.md). You do not
 need to create another credential, client or permission.
 
 Use a small, read-only job first: for example, a script that reads issues from one GitHub repository. You need console access, a provider credential with the required provider-side rights, and a client environment that can reach the advertised proxy.
@@ -15,11 +15,11 @@ Do not enter secrets in chat, issue comments or checked-in example files. The pr
 Need to create the provider integration first? Use the [GitHub App walkthrough](https://github.com/AndrewMohawk/catchplate/wiki/GitHub-App-setup) or [Google/X OAuth setup](https://github.com/AndrewMohawk/catchplate/wiki/OAuth-provider-setup). For your own JSON API, use the [custom Bearer/header example](https://github.com/AndrewMohawk/catchplate/wiki/Custom-API-credentials).
 
 Use [the Catchplate console](https://catchplate.example.com/) and hand over
-the [matching client release](../developer-quickstart.md#before-you-start).
+the [matching client release](https://github.com/AndrewMohawk/catchplate/blob/main/docs/developer-quickstart.md#before-you-start).
 Returning clients need a fresh private configuration and the new Catchplate CA;
 the old hostname and CA are no longer supported. Do not edit old downloads or
 rename an old certificate to make them appear current. Token expiry and saved
-permissions are not reset by the [rename](../catchplate-rename.md).
+permissions are not reset by the [rename](https://github.com/AndrewMohawk/catchplate/blob/main/docs/catchplate-rename.md).
 
 ## 1. Save the provider credential
 
@@ -68,7 +68,7 @@ Deliver the private JSON securely, the verified public CA file(s), the exact
 job/scope, the selected example directory/language and matching release. Include
 the login expiry and a contact for renewal. The developer needs no provider key
 or console administrator access. Share the
-[developer quickstart](../developer-quickstart.md#before-you-start), not a list of
+[developer quickstart](https://github.com/AndrewMohawk/catchplate/blob/main/docs/developer-quickstart.md#before-you-start), not a list of
 environment variables to reconstruct.
 
 If you reused a client and no longer hold its token, you cannot download a fresh

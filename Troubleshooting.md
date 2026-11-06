@@ -47,13 +47,13 @@ This checks local format, token expiry, pinned dependencies, CA files and query
 arguments with no DNS or provider request. `configuration_ready` is not proof
 of server activation, network reachability or a valid provider key. It is not a
 universal checker for GitHub, Gmail, npm, ECR or managed-client configs. MCP has
-its own local `--check`; use the [MCP guide](../../examples/mcp/README.md).
+its own local `--check`; use the [MCP guide](https://github.com/AndrewMohawk/catchplate/blob/main/examples/mcp/README.md).
 
 If you have a download from before the Catchplate cutover, obtain a fresh
 private configuration, the new verified Catchplate CA and the
-[matching client release](../developer-quickstart.md#before-you-start).
+[matching client release](https://github.com/AndrewMohawk/catchplate/blob/main/docs/developer-quickstart.md#before-you-start).
 The old hostname and CA are no longer supported by this instance. The
-[local converter](../../examples/client-config-migration.md) preserves old CA
+[local converter](https://github.com/AndrewMohawk/catchplate/blob/main/examples/client-config-migration.md) preserves old CA
 paths and is not a substitute for this fresh handoff. Never rewrite signed
 state, policy hashes, tokens or provider selectors by search-and-replace, and
 never disable TLS verification to work around a trust error.

@@ -4,17 +4,20 @@
 
 Catchplate lets your scripts, services, agents and CI jobs use provider credentials without receiving those credentials. You save the provider account or key once, give each workload its own Catchplate login, and decide what that workload may do.
 
-This guide is maintained with the application source. Its versioned pages work
-in this repository and a local checkout; a separate GitHub Wiki is optional. See
+This guide is maintained with the application source and published to the
+GitHub Wiki. Its versioned pages also work in this repository and a local checkout. See
 [Wiki publication status](https://github.com/AndrewMohawk/catchplate/blob/main/docs/wiki-publishing.md)
 only if you maintain the documentation.
 
-[Open the Catchplate console](https://catchplate.example.com/) using the homelab sign-in. This is the persistent product instance, not a separate demo. Returning after the rename? Obtain a fresh private client configuration and the new Catchplate CA; old hostnames, downloads and CA trust are not a compatibility route. See the [developer handoff](../developer-quickstart.md#before-you-start) and [rename record](../catchplate-rename.md). Ordinary setup does not require starting a pilot, building the proxy or enrolling a security key. [Instance walkthrough](https://github.com/AndrewMohawk/catchplate/blob/main/docs/operator-demo.md).
+[Open the Catchplate console](https://catchplate.example.com/) using the homelab sign-in. This is the persistent product instance, not a separate demo. Returning after the rename? Obtain a fresh private client configuration and the new Catchplate CA; old hostnames, downloads and CA trust are not a compatibility route. See the [developer handoff](https://github.com/AndrewMohawk/catchplate/blob/main/docs/developer-quickstart.md#before-you-start) and [rename record](https://github.com/AndrewMohawk/catchplate/blob/main/docs/catchplate-rename.md). Ordinary setup does not require starting a pilot, building the proxy or enrolling a security key. [Instance walkthrough](https://github.com/AndrewMohawk/catchplate/blob/main/docs/operator-demo.md).
 
 **Choose where you are:** [I need to grant access](https://github.com/AndrewMohawk/catchplate/wiki/Getting-started) ·
-[I already have the private JSON and CA](../developer-quickstart.md) ·
+[I already have the private JSON and CA](https://github.com/AndrewMohawk/catchplate/blob/main/docs/developer-quickstart.md) ·
 [My request failed](https://github.com/AndrewMohawk/catchplate/wiki/Troubleshooting). A developer with a working handoff can
 skip credential creation and administrator setup entirely.
+
+New to the model? [See how Catchplate works](https://github.com/AndrewMohawk/catchplate/wiki/How-Catchplate-works) through
+the setup, request, approval and trust-boundary diagrams.
 
 ## The three things you manage
 
@@ -31,6 +34,7 @@ skip credential creation and administrator setup entirely.
 ### Set up or administer Catchplate
 
 - [Get your first client working](https://github.com/AndrewMohawk/catchplate/wiki/Getting-started): save a credential, grant access, download the client configuration and check the result.
+- [Understand the request path](https://github.com/AndrewMohawk/catchplate/wiki/How-Catchplate-works): see where credentials, client tokens, permissions, CA trust, approval and audit fit.
 - [Add or connect a provider](https://github.com/AndrewMohawk/catchplate/wiki/Credentials-and-providers): GitHub App/PAT, Google, npm, X, Alchemy, custom keys and AWS/ECR.
 - Follow a worked setup: [GitHub App](https://github.com/AndrewMohawk/catchplate/wiki/GitHub-App-setup), [Google/X OAuth](https://github.com/AndrewMohawk/catchplate/wiki/OAuth-provider-setup), or [custom Bearer/header API](https://github.com/AndrewMohawk/catchplate/wiki/Custom-API-credentials).
 - [Choose and restrict permissions](https://github.com/AndrewMohawk/catchplate/wiki/Permissions-and-policies): provider presets, exact API paths, optional filtering and publishing hours.
@@ -40,7 +44,7 @@ skip credential creation and administrator setup entirely.
 
 ### Use Catchplate from your code or agent
 
-- [Run your first permitted read](../developer-quickstart.md): check the handoff, prepare one example once, then run it with the private config.
+- [Run your first permitted read](https://github.com/AndrewMohawk/catchplate/blob/main/docs/developer-quickstart.md): check the handoff, prepare one example once, then run it with the private config.
 - [Run an existing library or CI job](https://github.com/AndrewMohawk/catchplate/wiki/Clients-and-recipes): use the administrator-provided private client configuration with Node.js, Python, Go, curl, npm or GitHub Actions. You do not need the provider key.
 - [Connect an MCP-capable agent](https://github.com/AndrewMohawk/catchplate/wiki/Clients-and-recipes#connect-an-mcp-capable-agent): select downloaded permissions for the local stdio server without exporting provider keys.
 - [Fix a failed or uncertain operation](https://github.com/AndrewMohawk/catchplate/wiki/Troubleshooting): expired tokens, unavailable providers, TLS problems and saved-state recovery.
